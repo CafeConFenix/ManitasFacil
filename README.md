@@ -1,27 +1,56 @@
 # Manitas Fácil
-Web estática (HTML + CSS + JS, sin build ni backend). Todas las rutas son relativas (`./`).
 
-## Probar en local (terminal de VS Code)
-    python -m http.server 8080      # o: npx serve .
-    # abre http://localhost:8080
+**A practical, installable guide to everyday DIY and home repairs.** Browse tutorials by category and difficulty, follow clear step-by-step instructions, and keep track of your progress.
 
-## Publicar en GitHub Pages
-    git init && git add . && git commit -m "Manitas Fácil"
-    git branch -M main
-    git remote add origin https://github.com/CafeConFenix/ManitasFacil.git
-    git push -u origin main
-En GitHub: Settings → Pages → Source: **GitHub Actions**. El workflow publica en
-`https://cafeconfenix.github.io/ManitasFacil/`.
+🌐 **[Open Manitas Fácil](https://cafeconfenix.github.io/ManitasFacil/)**
 
-## Si falla el despliegue ("No artifacts named github-pages")
-El workflow separa subir (build) y publicar (deploy) en dos trabajos para evitar un fallo
-intermitente de GitHub. Si aun así falla, no uses "Re-run jobs": haz un commit nuevo o "Run workflow".
-Debe existir un solo archivo en `.github/workflows/` (borra `static.yml` si lo creaste desde la plantilla).
+Manitas Fácil is a static web app built with HTML, CSS and JavaScript. It needs no account, backend or build step, and it can work offline after it has been loaded.
 
-## Funciones
-Búsqueda y filtros (categoría y dificultad), favoritos, progreso de pasos guardado, modo paso a paso a pantalla completa
-(mantiene la pantalla encendida), copiar lista de la compra, compartir, imprimir, crear tutoriales propios,
-y funciona sin conexión / se puede instalar como app (`sw.js` + `manifest.webmanifest`).
+## Features
 
-## Ilustraciones
-Las imágenes de la portada son vectoriales y propias (`js/ilustraciones.js`): no hay fotos de terceros ni claves.
+- Search tutorials and filter them by category or difficulty.
+- Save favourites and track progress through tutorial steps.
+- Use a distraction-free, full-screen step-by-step mode.
+- Copy shopping lists, share tutorials and print instructions.
+- Create your own tutorials.
+- Install it as an app on supported devices.
+- Use it offline after the app has been cached.
+
+## Try it locally
+
+No dependencies or build tools are required.
+
+```bash
+python -m http.server 8080
+```
+
+Then open [http://localhost:8080](http://localhost:8080).
+
+You can also use `npx serve .` if you have Node.js installed.
+
+## Deployment
+
+The project is published with GitHub Pages using GitHub Actions:
+
+**https://cafeconfenix.github.io/ManitasFacil/**
+
+To deploy changes, push them to the repository's configured publishing branch. Check **Settings → Pages** if you need to review the publishing source.
+
+## Technology
+
+- HTML, CSS and vanilla JavaScript.
+- Static hosting; no application server or database.
+- Relative asset paths for portable deployment.
+- Custom vector illustrations in `js/ilustraciones.js`; no third-party photo library or API keys are required.
+
+## Language
+
+The application content is currently in Spanish. This README starts with an English overview so the project is easier to discover internationally.
+
+## Feedback and contributions
+
+Found an issue or have an idea for a useful tutorial? Please open an issue in this repository.
+
+---
+
+*Small repairs, clear instructions, more confidence doing things yourself.*

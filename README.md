@@ -1,5 +1,11 @@
 # Manitas Fácil
 
+<p align="center">
+  <a href="https://cafeconfenix.github.io/ManitasFacil/"><img alt="Abrir aplicación" src="https://img.shields.io/badge/abrir-app-176b5b"></a>
+  <img alt="Licencia MIT" src="https://img.shields.io/badge/licencia-MIT-blue">
+  <img alt="Estrellas" src="https://img.shields.io/github/stars/CafeConFenix/ManitasFacil?style=flat&label=estrellas">
+</p>
+
 **A practical, installable guide to everyday DIY and home repairs.** Browse tutorials by category and difficulty, follow clear step-by-step instructions, and keep track of your progress.
 
 🌐 **[Open Manitas Fácil](https://cafeconfenix.github.io/ManitasFacil/)**

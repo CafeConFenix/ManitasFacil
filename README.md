@@ -47,6 +47,10 @@ To deploy changes, push them to the repository's configured publishing branch. C
 
 The application content is currently in Spanish. This README starts with an English overview so the project is easier to discover internationally.
 
+## License
+
+This project is released under the [MIT License](LICENSE). The application and its vector illustrations are original project content.
+
 ## Feedback and contributions
 
 Found an issue or have an idea for a useful tutorial? Please open an issue in this repository.

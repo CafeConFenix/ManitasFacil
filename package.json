@@ -1,0 +1,9 @@
+{
+  "name": "manitas-facil",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static DIY and home repair guide",
+  "scripts": {
+    "test": "node --test"
+  }
+}
